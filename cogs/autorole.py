@@ -30,7 +30,7 @@ class AutoroleCog(commands.GroupCog, group_name="autorole"):
         active = ", ".join(f"<@&{rid}>" for rid in roles) or "None"
         await interaction.response.send_message(
             view=V2ResponseView(
-                title="<a:02_check:1584989118734147615> Autorole Added",
+                title="<a:gear:1585143149213388901> Autorole Added",
                 body=f"Added {role.mention} to autoroles.\n\n**Active Autoroles:** {active}",
             )
         )
